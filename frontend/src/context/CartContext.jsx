@@ -16,9 +16,9 @@ export const CartProvider = ({ children }) => {
         cart.map((item) =>
           item.id === product.id
             ? {
-                ...item,
-                quantity: item.quantity + 1,
-              }
+              ...item,
+              quantity: item.quantity + 1,
+            }
             : item
         )
       );
@@ -44,9 +44,9 @@ export const CartProvider = ({ children }) => {
       cart.map((item) =>
         item.id === id
           ? {
-              ...item,
-              quantity: item.quantity + 1,
-            }
+            ...item,
+            quantity: item.quantity + 1,
+          }
           : item
       )
     );
@@ -57,12 +57,12 @@ export const CartProvider = ({ children }) => {
       cart.map((item) =>
         item.id === id
           ? {
-              ...item,
-              quantity:
-                item.quantity > 1
-                  ? item.quantity - 1
-                  : 1,
-            }
+            ...item,
+            quantity:
+              item.quantity > 1
+                ? item.quantity - 1
+                : 1,
+          }
           : item
       )
     );

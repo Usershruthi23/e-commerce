@@ -28,7 +28,7 @@ function Checkout() {
           </button>
         </form>
       </div>
-       
+
 
       {/* Content */}
 

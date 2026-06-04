@@ -6,9 +6,9 @@ function ProductCard({ product }) {
 
   return (
     <motion.div
-    className="card"
-    whileHover={{ scale:1.05 }}
-    whileTap={{ scale:0.95 }}
+      className="card"
+      whileHover={{ scale: 1.05 }}
+      whileTap={{ scale: 0.95 }}
     >
       <img src={product.image} alt={product.name} />
 
@@ -26,15 +26,15 @@ function ProductCard({ product }) {
       <p>📝 {product.reviews} Reviews</p>
       <p>📦 Stock: {product.stock}</p>
       {
-      product.badge && 
-      (
-        <span className="badge">
-          {product.badge}
-        </span>
-      )
+        product.badge &&
+        (
+          <span className="badge">
+            {product.badge}
+          </span>
+        )
       }
 
-<p>₹ {product.price}</p>
+      <p>₹ {product.price}</p>
 
       <button
         onClick={() => addToCart(product)}
